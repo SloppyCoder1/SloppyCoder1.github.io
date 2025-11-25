@@ -1,0 +1,184 @@
+:: StoryTitle
+The Haunted house
+
+
+:: StoryData
+{
+  "ifid": "01191FEA-00EA-42D4-B383-464258D42482",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Restart",
+  "zoom": 0.6
+}
+
+
+:: 2nd Floor {"position":"900,500","size":"100,100"}
+You climb up the stairs and see it leads to one room. Will you knock on the door or just go in?
+[[Go In]]
+[[Knock]]
+
+
+:: Attack The person with your fists {"position":"1200,200","size":"100,100"}
+You decide to attack the person with your fists. idk why you picked this but now the person notices you. You were killed and he made you a scarecrow for his corn field
+[[Restart]] 
+[[Hide under bed in the room]]  
+
+
+:: Attack the person and steal the car {"position":"2600,600","size":"100,100"}
+You attack the person in the car and knocked him out. you then steal the care and make your escape. That person is never seen again.
+[[THE END]]
+
+
+:: Basement {"position":"1100,900","size":"100,100"}
+You go in to the basement and see that there is a lab down here. Should you take a look around or go to 2nd floor instead
+[[2nd Floor]] 
+[[Look Around]]
+
+
+:: Corn Field {"position":"2100,700","size":"100,100"}
+You run into the corn field just trying to hide from the monster. you keep going through the corn but you notice you can't get out. You have been lost in the corn field for 3 days and your very dehydrated. You decide to take a little nap, but you never awoke due to being dehydrated.
+[[Restart]] 
+[[Jump out of the window]] 
+
+
+:: Don't go in you will figure something else out {"position":"600,600","size":"100,100"}
+You Decide not to go in but was this the right choice because the wolf has noticed you and now you are being chased. The wolf catches up to you and now your dead... 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaUA7qO0QlotV6IgANknYwnCaI8yGxzZCQZA&s" width="400">
+[[Restart]] 
+ 
+
+GAME OVER
+
+
+
+:: Drink the potion {"position":"1400,900","size":"100,100"}
+You decide to drink a potion you found in a lab. You have started to turn green and you end up passing out and never waking up
+[[Restart]] 
+[[Look Around]] 
+
+
+:: Get in the car {"position":"2600,1100","size":"100,100"}
+You get in the car and you guys start driving away. Suddenly the man stops and points the gun at you. he says "do you really think you were going to escape?" He shoots you and now your life is over.
+[[Restart]] 
+[[Waved down the car]] 
+
+
+:: Get out through the window {"position":"1600,1000","size":"100,100"}
+You climb through the window and you decide on where you are going to go?
+[[Corn Field]]
+[[Road]]
+
+
+:: Go In {"position":"1200,700","size":"100,100"}
+You go into the room but you hear someone coming up the stairs so you go hide
+[[Hide under bed in the room]] 
+
+
+:: Go into house [Basement] {"position":"900,800","size":"100,100"}
+You see Stair's up to the 2nd floor and stairs to the basement. Which way will you go?
+[[2nd Floor]]
+[[Basement]]
+
+
+:: Go up stairs out of basement {"position":"1600,1200","size":"100,100"}
+You go up the stairs and you run to the front door you open it...  
+You get yanked back inside by the monster and never to be seen again.
+[[Restart]] 
+[[Press the button]] 
+
+
+:: Hide under bed in the room {"position":"1300,500","size":"100,100"}
+Your hiding under the bed and you hear someone open the door and all you can see is there legs. What are you going to do
+[[Tickle There feet]]
+[[Stay Silent]]
+
+
+:: Jump out of the window {"position":"1800,400","size":"100,100"}
+You jump out of the window. you land on your feet but now they are on fire and you made some noise. where will you go quickly before monster comes?
+[[Road]]
+[[Corn Field]] 
+
+
+:: Knock {"position":"1100,500","size":"100,100"}
+You Knock and something hears you because you hear someone runing up the stairs quickly what will you do??
+[[Hide under bed in the room]]
+[[Attack The person with your fists]]
+
+
+:: Leave the room and run for the door {"position":"1700,700","size":"100,100"}
+You go down the stairs and you run to the front door you open it...  
+You get yanked back inside by the monster and never to be seen again.
+[[Restart]] 
+[[Stay Silent]] 
+
+
+:: Look Around {"position":"1200,1100","size":"100,100"}
+You look around and you see a potion and a button what will you do?
+[[Press the button]]
+[[Drink the potion]]
+
+
+:: Look Left {"position":"700,800","size":"100,100"}
+You look the other way and you see a old house and you decide to go twards it to get a better view and now your at the house and deciding to go in.
+[[Go into house]]
+[[Don't go in you will figure something else out]]
+
+
+:: Look Right {"position":"700,500","size":"100,100"}
+You look right and see a scary wolf and you decide not to go that way.
+
+<img src="https://img.freepik.com/free-photo/wild-wolf-nature_23-2151430293.jpg?semt=ais_hybrid&w=740&q=80" width="600">
+[[Look Left]] 
+
+
+:: Press the button {"position":"1400,1100","size":"100,100"}
+You decide to press the button. right after you press the button an alarm goes off saying "self destruct mode activated, 40 seconds until explosion". What will you do?
+[[Go up stairs out of basement]]
+[[Get out through the window]]
+
+
+:: Restart {"position":"375,500","size":"100,100"}
+You wake up on the side of a road and you get up to look around and you decide to look around
+
+[[Look Right]]           
+[[Look Left]] 
+
+
+:: Road {"position":"2100,1000","size":"100,100"}
+You make a dash to the road and you see a car coming. what are you going to do?
+[[Waved down the car]]
+or you can go to the corn field to hide
+[[Corn Field]] 
+
+
+:: Stay Silent {"position":"1500,600","size":"100,100"}
+You stay silent under the bed until the monster leaves what now?
+[[Jump out of the window]]
+[[Leave the room and run for the door]]
+
+
+
+:: THE END {"position":"2900,600","size":"100,100"}
+Thankyou for playing the game hope you liked the story.
+
+
+:: Tickle There feet {"position":"1500,400","size":"100,100"}
+You decide to tickle their feet. idk why you picked this but now the person notices you. You were killed and he made you a scarecrow for his corn field
+[[Restart]] 
+[[Stay Silent]] 
+
+
+:: Waved down the car {"position":"2400,900","size":"100,100"}
+You wave down the care and a sketchy guy asks if you want a ride.
+[[Get in the car]]
+[[Attack the person and steal the car]]
+
+
+:: StoryStylesheet [stylesheet]
+tw-story {background-color:#021869
+}
+/*  This is used to change story background color and add border to story text */
+tw-passage{text-align: left;
+  border-style:double;
+  border-color:#db5151;
+}
